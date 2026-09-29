@@ -1,0 +1,14 @@
+# build artifacts -- rebuild with the command in README section 3
+*.exe
+*.o
+*.obj
+
+# generated instances -- regenerate with gen_families.py / generate_instances.py
+*.min
+instances/
+instances_all/
+instances_kk/
+
+# benchmark output -- run_clean.sh writes here
+results/
+*.log

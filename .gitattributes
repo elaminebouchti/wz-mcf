@@ -1,0 +1,10 @@
+# C++ sources are CRLF, matching wallacher_zimmermann.hpp.  Mixing endings
+# inside one file makes IntelliSense report bogus parse errors.
+*.hpp text eol=crlf
+*.cpp text eol=crlf
+
+# these must stay LF: CRLF breaks bash, and the interpreters expect LF
+*.sh  text eol=lf
+*.py  text eol=lf
+*.csv text eol=lf
+*.md  text eol=lf
